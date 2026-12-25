@@ -3,13 +3,7 @@
 CET231 Cyber & Information Security | Phase 2 artefact
 Team: PhishGuard Team | Lab group: Lab A4 | Team leader: Mohamed Magdy
 
-| Member | Student ID |
-|---|---|
-| Mohamed Magdy | 250103405 |
-| Abdelrahman Hanfy | 250100525 |
-| Abdelrahman Talha | 250101405 |
-| Moustafa Mahmoud | 250104275 |
-| Yousif Gamal | 240103307 |
+
 
 ## 1. What this artefact is
 
