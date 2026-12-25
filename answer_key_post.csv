@@ -1,0 +1,13 @@
+question_id,post_item,type,question,correct_answer,points,notes
+K1,Q3,knowledge,The official university email domain is mycampus.edu. Which sender is most suspicious?,it-helpdesk@mycampus-support.com,1,Equivalent to pre-test K1
+K2,Q1,knowledge,Which is the strongest warning sign in a message?,"It threatens: ""Verify within 1 hour or your account will be closed""",1,Equivalent to pre-test K2
+K3,Q2,knowledge,"You hover over a button saying ""Secure Login"" and see http://mycampus-login.verify-now.net. What does this suggest?","The link goes to a different domain than the one it claims to be, so it is suspicious",1,Equivalent to pre-test K3
+K4,Q7,knowledge,"You get an SMS: ""Your package could not be delivered. Pay a 15 EGP fee: http://short.example/xyz"". You did not order anything. What should you do?","Ignore and delete it; if unsure, check through the courier's official app or website",1,Equivalent to pre-test K4
+K5,Q8,knowledge,"An email says it is from your professor, uses a free email address, and urgently asks you to buy gift cards and send the codes. This is most likely:",An impersonation scam (phishing),1,Equivalent to pre-test K5
+K6,Q10,knowledge,An unknown sender emails an attachment named Invoice.pdf.exe. What is the problem?,"The double extension means it is actually an executable program, so do not open it",1,Equivalent to pre-test K6
+K7,Q4,knowledge,What is phishing?,Deceptive messages that trick you into giving information or clicking harmful links,1,Equivalent to pre-test K7
+K8,Q12,knowledge,You clicked a suspicious link and typed your password. What should you do first?,"Change your password immediately on the real website, enable MFA, and report it to IT",1,Equivalent to pre-test K8
+K9,Q5,knowledge,What is spear phishing?,A targeted phishing message personalised to a specific person or group,1,Equivalent to pre-test K9
+K10,Q9,knowledge,What is the safest way to check whether a message from your bank or university is real?,"Open the official website or app yourself, or use a contact number you already know ✓",1,Equivalent to pre-test K10. The live form option text contains a check mark (✓); match the export string exactly
+N1,Q11,knowledge,Which protects your account even if your password is stolen through phishing?,Multi-factor authentication (MFA),1,Post-test only; not in the pre/post comparison
+N2,Q6,knowledge,"You receive: ""Dear Student, your mailbox is 98% full. Click here to increase storage or lose your emails today. – Mail Admin"" from mail-admin@mycampus-support.net. What is the best action?",Do not click; report it to IT and delete it,1,Post-test only; not in the pre/post comparison

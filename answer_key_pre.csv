@@ -1,0 +1,15 @@
+question_id,type,question,correct_answer,points,notes
+K1,knowledge,Which sender address is the most suspicious in a message claiming to be from BankX?,support@bankx-secure-login.com,1,Lookalike domain; bankx.com addresses are the real domain
+K2,knowledge,"You receive a message saying: ""Your account will be closed in one hour, click here immediately!"" What is the biggest warning sign in it?",The urgency and the threat,1,
+K3,knowledge,"The link text in a message says ""www.bankx.com"", but when you hover over it, it shows ""bankx.verify-now.net"". What does this mean?",The link is misleading and you should not click it,1,
+K4,knowledge,What is smishing?,Phishing carried out through SMS text messages,1,
+K5,knowledge,You receive a WhatsApp message from a new number claiming to be your manager and asking you to send phone credit urgently. What should you do?,"Verify with your manager through another known channel, such as calling their usual number",1,
+K6,knowledge,Which attachment name is the most dangerous?,invoice.pdf.exe,1,Double extension hides an executable
+K7,knowledge,What is the difference between spam and phishing?,"Spam is unwanted junk mail, while phishing tries to trick you into giving away your data or mo",1,Option text is cut off in the form ("mo" instead of "money"); match the export string exactly
+K8,knowledge,You entered your password on a fake website. What should you do first?,"Change your password immediately from the real website, enable MFA, and report it",1,
+K9,knowledge,"An email addresses you by name, mentions your professor and your course, and asks you to open a file. What type of attack is this?",Spear phishing,1,
+K10,knowledge,"You receive a message from your bank asking you to ""update your details"" through a link. What is the safest response?","Open the bank's app or website yourself, or call the official number, without using the link",1,
+B1,behaviour,"When someone sends you a link, how often do you check it before clicking?",,0,Self-report; not scored. Higher = Always
+B2,behaviour,"When you receive an email, how often do you check the real sender address (not just the display name)?",,0,Self-report; not scored. Higher = Always
+B3,behaviour,Have you ever reported a suspicious message or email?,,0,Self-report; not scored
+B4,behaviour,Have you ever clicked on a link and later realised it was suspicious?,,0,Self-report; not scored
