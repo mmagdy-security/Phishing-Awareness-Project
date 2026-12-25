@@ -1,5 +1,8 @@
-Place here the unmodified exports from Google Forms (anonymous, no names or emails):
-- pre-test .csv
-- Phishing Awareness Campaign – Post-Test .csv
-Do not edit these files. Analysis is done on copies inside 04_Analysis/P16_Analysis.xlsx.
-Before saving, check that no free-text answer contains personal details.
+01_Materials - campaign materials
+
+- Poster.jpg                              Campaign poster
+- video5843623943344235372.mp4            Awareness video (about 1 min 48 s, 1280x720)
+- links.txt                               Preview links to the forms and the Blooket quiz (still empty: add them)
+
+The interactive "Phish or Legit?" quiz is hosted on Blooket; see 05_Evidence/TC-01/interactive test.jpg.
+All examples are fictional and contain no working links.
